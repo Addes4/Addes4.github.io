@@ -1,5 +1,6 @@
 import { Entries, Ref, Row, Section, Subsection } from '@/components/paper'
 import Mosa from '@/components/Mosa'
+import Neumann from '@/components/Neumann'
 import { experience, service } from '@/data/experience'
 import { profile } from '@/data/profile'
 import { projects } from '@/data/projects'
@@ -66,8 +67,9 @@ export default function Home() {
 
         <Section n="2" title="Projects">
           <Mosa />
+          <Neumann />
           {projects.map((project, i) => (
-            <Subsection key={project.title} n={`2.${i + 2}`} title={project.title}>
+            <Subsection key={project.title} n={`2.${i + 3}`} title={project.title}>
               <Row
                 margin={
                   <p>

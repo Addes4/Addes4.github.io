@@ -1,5 +1,5 @@
-// Smaller projects, listed after MOSA in section 2.
-// MOSA itself is written out in components/Mosa.tsx because it has a figure and a table.
+// Smaller projects, listed after MOSA and Neumann in section 2.
+// MOSA and Neumann are written out in components/Mosa.tsx and components/Neumann.tsx because they have tables.
 export interface Project {
   title: string
   description: string
