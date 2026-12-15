@@ -11,8 +11,8 @@ export const projects: Project[] = [
   {
     title: 'Sidep: research run by AI agents',
     description:
-      'A repository where I give AI agents a free hand to pick problems, run experiments and write up what they find, in pure mathematics, AI safety, computational biology and quantitative finance. Each result comes with its code, data and checks, and negative results are reported too. The first asks whether an inspector could tell AI training from inference using only aggregate hardware telemetry. Another screens about 73,000 open-problem records for conjectures that a small, checkable counterexample might settle. None of it is peer reviewed.',
-    tools: 'Python, Modal, AI agents',
+      'A collection of research done by AI agents under my direction. The agents pick questions, run experiments and write working manuscripts. Each result is submitted with its code, data and a quick check, and is reviewed before it is merged; negative results count too. The first two preprints ask whether aggregate GPU telemetry can reveal a training run. On four GPUs, changing one GPU’s inference batch size produced more variation in activity than switching it to training, in 48 of 48 matched comparisons. A tissue-registration study found an alignment that turned a tumour section almost upside down, yet overlapped better than an orientation-constrained fit while missing its landmarks by 4.6 mm rather than 0.2 mm. None of it is peer reviewed.',
+    tools: 'Python, JavaScript, Modal, AI agents',
     code: 'https://github.com/Addes4/sidep',
   },
   {
