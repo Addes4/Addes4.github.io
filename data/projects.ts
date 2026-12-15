@@ -9,11 +9,11 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'Orbital mechanics',
+    title: 'Sidep: research run by AI agents',
     description:
-      'A Newtonian simulation of planetary motion that compares forward Euler with symplectic Euler over long runs. It builds from a fixed Sun to a moving two-body system, and ends with a Sun–Earth–Jupiter slingshot in which a spacecraft gains enough energy to escape.',
-    tools: 'Python, Matplotlib',
-    code: 'https://github.com/Addes4/orbital_simulation',
+      'A repository where I give AI agents a free hand to pick problems, run experiments and write up what they find, in pure mathematics, AI safety, computational biology and quantitative finance. Each result comes with its code, data and checks, and negative results are reported too. The first asks whether an inspector could tell AI training from inference using only aggregate hardware telemetry. Another screens about 73,000 open-problem records for conjectures that a small, checkable counterexample might settle. None of it is peer reviewed.',
+    tools: 'Python, Modal, AI agents',
+    code: 'https://github.com/Addes4/sidep',
   },
   {
     title: 'Spectral filtering of an ECG signal',
