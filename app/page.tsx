@@ -30,9 +30,11 @@ export default function Home() {
               </span>
               <span>{profile.location}</span>
             </p>
-            <a className="title-email" href={`mailto:${profile.email}`}>
-              {profile.email}
-            </a>
+            <p className="title-links">
+              <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              <a href={profile.linkedin.href}>{profile.linkedin.label}</a>
+              <a href={profile.github.href}>{profile.github.label}</a>
+            </p>
           </header>
         </Row>
 
